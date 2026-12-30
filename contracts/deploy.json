@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "JunctionHabita495",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
